@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Ponte de MDF</title>
+    <link rel="stylesheet" href="mag.css">
+    <link rel="icon" href="logoMag.ico" type="image/x-icon">
+    
+<style>
+   
+section {
+    display: flex;
+    align-items: center;
+    padding: 50px 20px;
+    width: 100%;
+}
+
+section h2 {
+    font-size: 2rem;
+    color: #f0a500;
+    margin-bottom: 20px;
+}
+
+section p {
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+#introducao, #montagem {
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.dark-section {
+    background-color: #1f1f1f;
+    color: #e0e0e0;
+    justify-content: flex-end;
+    text-align: right;
+}
+
+section div {
+    flex: 1;
+    padding: 20px;
+}
+
+section div.content {
+    max-width: 50%;
+}
+
+section div.image, 
+section div.video {
+    max-width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section div.image img, 
+section div.video video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+section div.video video {
+    height: 100%;
+    width: auto;
+    max-height: 500px;
+    object-fit: contain; 
+}
+
+</style>
+    </head>
+
+<body>
+    
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/logoMag.png" alt="Logo da Empresa">
+            </a>
+            <span class="empresa-nome">Magnners</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#sobre-nos">Sobre Nós</a></li>
+                <li><a href="index.html#projetos">Projetos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br>
+
+    <section id="introducao">
+        <div class="content">
+            <h2>Introdução</h2>
+            <p>
+                A Magnners, com a missão de combinar a criatividade e precisão técnica aceitou um projeto desafiador: 
+                a construção de uma ponte utilizando exclusivamente MDF. 
+                Esse material, conhecido por sua resistência moderada, 
+                foi o ponto principal para testar os conhecimentos de engenharia aplicada em escala reduzida. 
+                A ponte não apenas demonstra inovação em design, 
+                mas também exibe a marca da empresa de transformar ideias em estruturas funcionais.
+            </p>
+        </div>
+        <div class="image">
+            <img src="img/ponteInt.jpeg" alt="Não foi possível carregar a imagem.">
+        </div>
+    </section>
+
+
+    <section id="planejamento" class="dark-section">
+        <div class="image">
+            <img src="img/pontePlan.jpeg" alt="Não foi possível carregar a imagem.">
+        </div>
+        <div class="content">
+            <h2>Planejamento e Desafios</h2>
+            <p>
+                O primeiro passo foi o planejamento detalhado. Nossa equipe utilizou softwares de modelagem 2D e 3D para criar o design da ponte, 
+                garantindo que cada peça de MDF fosse cortada pela cortadora a laser e ajustada com precisão. 
+                O maior desafio foi equilibrar resistência e leveza, aproveitando as propriedades do material. 
+                Além disso, cada junta e conexão foi analisada e testada para suportar o peso ideal, simulando condições reais.
+            </p>
+        </div>
+    </section>
+
+    <section id="montagem">
+        <div class="content">
+            <h2>Montagem</h2>
+            <p>
+                A montagem da ponte foi um processo cuidadoso e artesanal. Cada peça foi cortada a laser para garantir precisão milimétrica, 
+                e o encaixe das partes foi feito manualmente. Durante a construção, utilizamos técnicas de reforço estrutural, 
+                como camadas de MDF sobrepostas, colagem estratégica e uso de parafusos para aumentar a durabilidade da ponte. 
+                A fase de montagem foi um exercício de paciência e coordenação entre os membros da equipe.
+            </p>
+        </div>
+        <div class="image">
+            <img src="img/ponteMont.jpeg" alt="Não foi possível carregar a imagem.">
+        </div>
+    </section>
+
+    <section id="resultado" class="dark-section">
+        <div class="video">
+            <video controls>
+                <source src=".mp4/ponteFinal.mp4" type="video/mp4">
+                Seu navegador não suporta o elemento de vídeo.
+            </video>
+        </div>
+        <div class="content">
+            <h2>Resultado Final</h2>
+            <p>
+                O resultado foi uma ponte estável, capaz de suportar cargas proporcionais ao tamanho do projeto, 
+                demonstrando a versatilidade do MDF em estruturas de pequena escala. 
+                O sucesso da ponte de MDF é uma prova da criatividade e da competência da nossa equipe, 
+                além de ser um exemplo claro de como ideias ousadas podem ser transformadas em realidade.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Empresa de Tecnologia. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
